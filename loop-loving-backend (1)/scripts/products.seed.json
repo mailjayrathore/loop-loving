@@ -1,0 +1,262 @@
+[
+  {
+    "id": "k1",
+    "name": "Red Bow Pearl Keychain",
+    "category": "Keychains",
+    "price": 249,
+    "mrp": 300,
+    "stock": 15,
+    "variants": [
+      "Standard"
+    ],
+    "description": "A fuzzy crochet bow with a dangling pearl strand and a gold-tone ring.",
+    "photo": "bow"
+  },
+  {
+    "id": "g3",
+    "name": "Kanha Ji Woolen Peacock Dress",
+    "category": "Kanha Ji Dresses",
+    "price": 799,
+    "mrp": 1000,
+    "stock": 4,
+    "variants": [
+      "Standard"
+    ],
+    "description": "Blue and green woolen dress with peacock-feather motifs, gold bead trim, matching crown and base mat.",
+    "photo": "kpeacock"
+  },
+  {
+    "id": "k2",
+    "name": "Pink Turtle Keychain",
+    "category": "Keychains",
+    "price": 199,
+    "mrp": 250,
+    "stock": 12,
+    "variants": [
+      "Standard"
+    ],
+    "description": "A tiny amigurumi turtle with a striped shell on a gold-tone chain.",
+    "photo": "turtle"
+  },
+  {
+    "id": "d1",
+    "name": "Diwali Shubh Decoration",
+    "category": "Home Decor",
+    "price": 449,
+    "mrp": 550,
+    "stock": 8,
+    "variants": [
+      "Standard"
+    ],
+    "description": "Festive crochet hanging with a Shubh emblem, flowers, pearl strands and brass bells.",
+    "photo": "shubh"
+  },
+  {
+    "id": "k3",
+    "name": "Brown Bear Keychain",
+    "category": "Keychains",
+    "price": 179,
+    "mrp": 250,
+    "stock": 14,
+    "variants": [
+      "Standard"
+    ],
+    "description": "A cuddly crochet bear face on a gold-tone chain.",
+    "photo": "bear"
+  },
+  {
+    "id": "b1",
+    "name": "Rose Pouch Bag",
+    "category": "Crochet Bags",
+    "price": 549,
+    "mrp": 700,
+    "stock": 6,
+    "variants": [
+      "Standard"
+    ],
+    "description": "Hand-crocheted drawstring pouch finished with red roses and gold beads.",
+    "photo": "pouch"
+  },
+  {
+    "id": "k6",
+    "name": "Daisy Keychain",
+    "category": "Keychains",
+    "price": 199,
+    "mrp": 250,
+    "stock": 11,
+    "variants": [
+      "Standard"
+    ],
+    "description": "A cheerful crochet daisy with a little green leaf.",
+    "photo": "daisy"
+  },
+  {
+    "id": "g1",
+    "name": "Kanha Ji Woolen Yellow Dress",
+    "category": "Kanha Ji Dresses",
+    "price": 649,
+    "mrp": 800,
+    "stock": 7,
+    "variants": [
+      "Standard"
+    ],
+    "description": "Warm yellow and red woolen dress with a matching crown and flower-petal base mat.",
+    "photo": "kyellow"
+  },
+  {
+    "id": "k5",
+    "name": "Smiley Keychain",
+    "category": "Keychains",
+    "price": 179,
+    "mrp": 250,
+    "stock": 18,
+    "variants": [
+      "Standard"
+    ],
+    "description": "A happy yellow smiley, crocheted in soft yarn.",
+    "photo": "smiley"
+  },
+  {
+    "id": "d2",
+    "name": "Diwali Labh Decoration",
+    "category": "Home Decor",
+    "price": 449,
+    "mrp": 550,
+    "stock": 9,
+    "variants": [
+      "Standard"
+    ],
+    "description": "Festive crochet hanging with a Labh emblem, flowers, pearl strands and brass bells.",
+    "photo": "labh"
+  },
+  {
+    "id": "k4",
+    "name": "Blue & White Loop Keychain",
+    "category": "Keychains",
+    "price": 199,
+    "mrp": 250,
+    "stock": 10,
+    "variants": [
+      "Standard"
+    ],
+    "description": "Interlocking crochet loops in blue and white.",
+    "photo": "loop"
+  },
+  {
+    "id": "g5",
+    "name": "Kanha Ji Yellow-Red Dress",
+    "category": "Kanha Ji Dresses",
+    "price": 699,
+    "mrp": 850,
+    "stock": 3,
+    "variants": [
+      "Standard"
+    ],
+    "description": "Soft cream dress with a red rose-border base mat, pearls and a matching crown.",
+    "photo": "kred"
+  },
+  {
+    "id": "k7",
+    "name": "Lion Keychain",
+    "category": "Keychains",
+    "price": 199,
+    "mrp": 250,
+    "stock": 9,
+    "variants": [
+      "Standard"
+    ],
+    "description": "A bright crochet lion with a scalloped mane on a gold-tone chain.",
+    "photo": "lion"
+  },
+  {
+    "id": "g2",
+    "name": "Kanha Ji Winter White-Red Dress",
+    "category": "Kanha Ji Dresses",
+    "price": 749,
+    "mrp": 900,
+    "stock": 5,
+    "variants": [
+      "Standard"
+    ],
+    "description": "Fluffy white and red winter dress with pearl and stone detailing, crown and base mat.",
+    "photo": "kwinter"
+  },
+  {
+    "id": "g4",
+    "name": "Kanha Ji White-Green Dress",
+    "category": "Kanha Ji Dresses",
+    "price": 599,
+    "mrp": 750,
+    "stock": 6,
+    "variants": [
+      "Standard"
+    ],
+    "description": "Fresh green and white petal-style base mat with a matching dress and crown.",
+    "photo": "kgreen"
+  },
+  {
+    "id": "k8",
+    "name": "Green Turtle Keychain",
+    "category": "Keychains",
+    "price": 199,
+    "mrp": 250,
+    "stock": 12,
+    "variants": [
+      "Standard"
+    ],
+    "description": "A little green amigurumi turtle with a white-striped shell on a gold-tone chain.",
+    "photo": "gturtle"
+  },
+  {
+    "id": "k9",
+    "name": "Evil Eye Keychain",
+    "category": "Keychains",
+    "price": 199,
+    "mrp": 250,
+    "stock": 14,
+    "variants": [
+      "Standard"
+    ],
+    "description": "A round crochet evil eye in blue, teal and white on a gold-tone chain.",
+    "photo": "evileye"
+  },
+  {
+    "id": "k10",
+    "name": "Football Keychain",
+    "category": "Keychains",
+    "price": 199,
+    "mrp": 250,
+    "stock": 10,
+    "variants": [
+      "Standard"
+    ],
+    "description": "A classic black-and-white crochet football on a gold-tone chain.",
+    "photo": "football"
+  },
+  {
+    "id": "k11",
+    "name": "Girly Keychain",
+    "category": "Keychains",
+    "price": 199,
+    "mrp": 250,
+    "stock": 11,
+    "variants": [
+      "Standard"
+    ],
+    "description": "A plump crochet ball in blue, teal and white on a gold-tone chain.",
+    "photo": "girly"
+  },
+  {
+    "id": "h1",
+    "name": "Lemon Hanging Home Decor",
+    "category": "Home Decor",
+    "price": 349,
+    "mrp": 450,
+    "stock": 8,
+    "variants": [
+      "Standard"
+    ],
+    "description": "Two plump crochet lemons with leaves and a white blossom on a hanging loop. A cheerful touch for your home.",
+    "photo": "lemons"
+  }
+]

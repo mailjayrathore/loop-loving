@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Loop Loving – Handmade Crochet</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="top">
+      Free shipping on orders above ₹999. Cash on Delivery available.
+    </div>
+    <header>
+      <button
+        class="mb"
+        onclick="document.body.classList.toggle('mo')"
+        aria-label="Menu"
+      >
+        ☰</button
+      ><span class="brand" onclick="location.hash = 'home'">Loop Loving</span
+      ><span class="links">
+        <button class="nav" data-v="home" onclick="location.hash = 'home'">
+          Home</button
+        ><button class="nav" data-v="shop" onclick="location.hash = 'shop'">
+          Shop
+        </button>
+        <button class="nav" data-v="track" onclick="location.hash = 'track'">
+          Track order
+        </button>
+        <button
+          class="nav"
+          data-v="account"
+          id="acb"
+          onclick="location.hash = 'account'"
+        >
+          Sign in</button
+        ><button class="nav" data-v="admin" onclick="location.hash = 'admin'">
+          Admin
+        </button></span
+      >
+      <button class="btn" onclick="cartM()">
+        Cart (<span id="cn">0</span>)
+      </button>
+    </header>
+    <main>
+      <section id="v-shop">
+        <div class="hero2">
+          <div class="hx">
+            <h1>Soft things, crocheted slowly.</h1>
+            <p>
+              Bags, blooms and small companions, stitched by hand and made to
+              order for the people you love.
+            </p>
+            <button
+              class="btn"
+              onclick="
+                document
+                  .getElementById('grid')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              Shop the collection
+            </button>
+            <button
+              class="btn alt"
+              onclick="
+                cat = 'Customized Gifts';
+                chips();
+                grid();
+                document
+                  .getElementById('grid')
+                  .scrollIntoView({ behavior: 'smooth' });
+              "
+            >
+              Custom gifts
+            </button>
+          </div>
+          <div class="hc">
+            <div class="h1i" id="h1i"></div>
+            <div class="h2i" id="h2i"></div>
+          </div>
+        </div>
+        <div class="ctr">
+          <h1 class="ct" id="ct">Crochet Collection</h1>
+          <p class="cd" id="cd"></p>
+        </div>
+        <div class="shop">
+          <aside id="flt"></aside>
+          <div>
+            <div class="bar">
+              <select id="so" aria-label="Sort">
+                <option value="new">Most relevant</option>
+                <option value="lo">Price: low to high</option>
+                <option value="hi">Price: high to low</option></select
+              ><input
+                id="q"
+                type="search"
+                placeholder="Search products…"
+                aria-label="Search products"
+              /><span class="dn"
+                ><button onclick="dn(3)" aria-label="3 columns">▥</button
+                ><button onclick="dn(4)" aria-label="4 columns">▦</button
+                ><button onclick="dn(5)" aria-label="5 columns">▩</button></span
+              >
+            </div>
+            <div id="cg"></div>
+            <div class="grid" id="grid"></div>
+            <div class="pg" id="pgr"></div>
+          </div>
+        </div>
+      </section>
+      <section id="v-track" class="hide">
+        <h2>Track your order</h2>
+        <div class="f" style="max-width: 420px">
+          <label>Order ID</label><input id="tid" placeholder="LL-1234" /><label
+            >Phone number used at checkout</label
+          ><input id="tph" inputmode="numeric" />
+          <p><button class="btn" onclick="track()">Track order</button></p>
+        </div>
+        <div id="tr"></div>
+      </section>
+      <section id="v-home" class="hide"></section>
+      <section id="v-account" class="hide"></section>
+      <section id="v-admin" class="hide"></section>
+    </main>
+    <footer>
+      <div class="fb">Loop Loving</div>
+      <p>
+        Every piece is crocheted by hand and made to order. Free shipping above
+        ₹999. Cash on Delivery available.
+      </p>
+      <p class="fc">
+        Personalised gifts are made on order. WhatsApp
+        <a href="https://wa.me/918218874448" target="_blank" rel="noopener"
+          >+91 82188 74448</a
+        >
+        &middot;
+        <a href="mailto:rajputjay2509@gmail.com">rajputjay2509@gmail.com</a>
+      </p>
+      <p class="fl">
+        <a href="#home">Home</a><a href="#shop">Shop</a
+        ><a href="#track">Track order</a><a href="#account">My account</a>
+      </p>
+    </footer>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <filter id="fz" x="-10%" y="-10%" width="120%" height="125%">
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency=".75"
+            numOctaves="2"
+            result="n"
+          />
+          <feDisplacementMap
+            in="SourceGraphic"
+            in2="n"
+            scale="3.5"
+            result="d"
+          />
+          <feDropShadow
+            in="d"
+            dx="2"
+            dy="5"
+            stdDeviation="3.5"
+            flood-color="#000"
+            flood-opacity=".35"
+          />
+        </filter>
+        <filter id="gr">
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency=".85"
+            numOctaves="1"
+          />
+          <feColorMatrix
+            values="0 0 0 0 .3 0 0 0 0 .22 0 0 0 0 .15 0 0 0 .3 0"
+          />
+        </filter>
+        <radialGradient id="sh" cx=".35" cy=".3" r=".85">
+          <stop offset="0" stop-color="#fff" stop-opacity=".3" />
+          <stop offset=".55" stop-color="#fff" stop-opacity="0" />
+          <stop offset="1" stop-color="#000" stop-opacity=".42" />
+        </radialGradient>
+      </defs>
+    </svg>
+    <div id="ov"><div id="mb"></div></div>
+    <script src="js/photos.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/api-layer.js"></script>
+  </body>
+</html>
