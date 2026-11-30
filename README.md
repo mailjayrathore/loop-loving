@@ -1,74 +1,121 @@
-# 🧶 Loop Loving – Handmade Crochet E-Commerce Platform
 
-Loop Loving is a full-stack e-commerce platform designed for handmade crochet products, providing customers with a seamless shopping experience and administrators with an efficient order management system.
+# 🧶 Loop Loving
 
-The platform focuses on combining a premium shopping experience with secure payment processing and efficient backend management.
+### Handmade Crochet Creations, Made with Love ❤️
+
+Loop Loving is a full-stack crochet e-commerce platform designed to bring beautiful, handmade crochet products to customers through a seamless online shopping experience.
+
+From handcrafted keychains and bags to home decor and customized gifts, Loop Loving provides a premium shopping experience with a warm, elegant interface.
+
+---
+
+## 🌸 Website Preview
+
+### 🏠 Homepage
+![Loop Loving Homepage](assets/screenshots/homepage.png)
+
+### 🛍️ Shop Page
+![Loop Loving Shop Page](assets/screenshots/shop-page.png)
+
+---
 
 ## ✨ Features
 
-- **Product Catalog:** Browse handmade crochet products with detailed product information.
-- **Shopping Cart:** Add, remove, and manage products before checkout.
-- **Secure Checkout:** Complete orders through a structured checkout process.
-- **Online Payments:** Razorpay payment gateway integration with server-side payment verification.
-- **Cash on Delivery:** Alternative COD payment option.
-- **Admin Dashboard:** Manage products, orders, and customer information.
-- **Authentication:** Secure user authentication and protected routes.
-- **Order Management:** Track order details and payment statuses.
+### 👤 Customer Features
+- Browse handmade crochet products.
+- Search products by name.
+- Filter products by category and price.
+- Sort products according to relevance and price.
+- View detailed product information.
+- Add products to shopping cart.
+- Secure user authentication.
+- Place orders online.
+- Cash on Delivery (COD) option.
+- Razorpay payment integration.
+- Track order status.
+
+### 🔐 Admin Features
+- Admin authentication.
+- Manage products and inventory.
+- Add, update and delete products.
+- Manage customer orders.
+- Update order statuses.
+- Admin dashboard for store management.
+
+### 🎨 UI/UX Features
+- Premium handmade-inspired design.
+- Responsive product grid.
+- Elegant typography and color palette.
+- Product-focused layouts.
+- Smooth shopping experience.
+
+---
 
 ## 🛠️ Tech Stack
 
-| Category | Technologies |
+| Technology | Purpose |
 |---|---|
-| Frontend | HTML, CSS, JavaScript |
-| Backend | Node.js, Express.js |
-| Database | MongoDB, Mongoose |
-| Payment Gateway | Razorpay |
-| Authentication | JWT |
-| Deployment | Render |
+| React.js | Frontend development |
+| JavaScript | Application logic |
+| Tailwind CSS | Styling and responsive UI |
+| Node.js | Backend runtime |
+| Express.js | REST API development |
+| MongoDB | Database |
+| Mongoose | Database modeling |
+| JWT | Authentication |
+| Razorpay | Online payment integration |
+| Git & GitHub | Version control |
 
-*Adjust the technology list to match the actual implementation.*
+---
 
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```text
-LoopLoving/
+loop-loving/
 │
 ├── loop-loving-frontend/
-│   ├── index.html
-│   ├── css/
-│   ├── js/
-│   └── assets/
+│   ├── public/
+│   ├── src/
+│   ├── package.json
+│   └── ...
 │
 ├── loop-loving-backend/
-│   ├── controllers/
-│   ├── models/
-│   ├── routes/
-│   ├── middleware/
-│   ├── config/
-│   └── server.js
+│   ├── src/
+│   ├── package.json
+│   └── ...
+│
+├── assets/
+│   └── screenshots/
+│       ├── homepage.png
+│       └── shop-page.png
 │
 └── README.md
 ```
 
-*The structure above is illustrative; actual folders may differ.*
+---
 
 ## ⚙️ Installation & Setup
 
-### 1. Clone the Repository
+### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd LoopLoving
+git clone https://github.com/mailjayrathore/loop-loving.git
 ```
 
-### 2. Backend Setup
+```bash
+cd loop-loving
+```
+
+### 2. Setup Backend
 
 ```bash
 cd loop-loving-backend
 npm install
 ```
 
-Create a `.env` file in the backend directory:
+Create a `.env` file in the backend directory.
+
+Configure the environment variables required by your application:
 
 ```env
 PORT=5000
@@ -76,7 +123,6 @@ MONGODB_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret
 RAZORPAY_KEY_ID=your_razorpay_key_id
 RAZORPAY_KEY_SECRET=your_razorpay_key_secret
-RAZORPAY_WEBHOOK_SECRET=your_webhook_secret
 ```
 
 Start the backend:
@@ -85,47 +131,55 @@ Start the backend:
 npm run dev
 ```
 
-Use the actual start script defined in your backend `package.json`.
+### 3. Setup Frontend
 
-### 3. Frontend Setup
+Open another terminal:
 
-Open the frontend folder and run it using your configured local development server or browser, depending on the project setup.
+```bash
+cd loop-loving-frontend
+npm install
+```
 
-## 💳 Payment Integration
+Configure frontend environment variables as required by your application.
 
-Loop Loving integrates Razorpay to support online payments.
+Start the frontend:
 
-The payment workflow includes:
+```bash
+npm run dev
+```
 
-1. Creating a payment order through the backend.
-2. Opening the Razorpay Checkout interface.
-3. Verifying payment signatures on the server.
-4. Updating payment and order statuses.
-5. Supporting Cash on Delivery as an alternative payment method.
+---
 
-## 🔐 Security
+## 🔒 Security
 
+- JWT-based authentication.
+- Protected admin routes.
 - Environment variables for sensitive credentials.
-- Server-side validation of order amounts.
-- Secure payment signature verification.
-- Protected API endpoints.
-- Authentication and authorization for restricted operations.
+- Backend-side payment verification.
+- Secure database connectivity.
+- Server-side validation and authorization.
 
-## 🚀 Future Improvements
+---
 
-- Integration with delivery partners for shipment tracking.
-- Automated order notifications.
+## 🚀 Future Enhancements
+
+- Integration with delivery partners such as Shiprocket.
+- Real-time shipment tracking.
+- Order confirmation emails.
+- Advanced inventory management.
 - Customer reviews and ratings.
-- Advanced sales analytics in the admin dashboard.
+- Wishlist functionality.
+
+---
 
 ## 👨‍💻 Developer
 
 **Jay Rathore**
 
-B.Tech – Computer Science Engineering (AI)
+B.Tech Computer Science Engineering (AI)
 
-- GitHub: https://github.com/mailjayrathore
+- GitHub: [@mailjayrathore](https://github.com/mailjayrathore)
 
 ---
 
-⭐ If you find this project interesting, consider giving it a star!
+### ❤️ Made with creativity and code.
